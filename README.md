@@ -1,81 +1,129 @@
-#Hi, I'm Yabets! 👋
+<!-- 
+======================================================================
+=                     PASTE THIS INTO YOUR README.md                   =
+======================================================================
+-->
+<!-- 
+INSTRUCTIONS: For the images to work, you must first create an 'assets' 
+folder in this repository and upload your images there as 'jebena.jpg' 
+and 'etn_coin.jpg'.
+-->
 
-<a href="https://www.linkedin.com/in/yabets-abebe-53866136a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
+<!-- DYNAMIC HEADER - Updated with Ethiopian Green -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=wave&color=078930&height=300&section=header&text=Hi,%20I'm%20Yabets!%20👋&fontSize=70&animation=fadeIn&fontAlignY=38&desc=A%20Developer%20from%20Addis%20Ababa,%20Ethiopia%20🇪🇹&descAlignY=51&descAlign=62" alt="Header Banner"/>
+</p>
 
-<a href="https://t.me/ethiominore" target="_blank">
-<img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Channel"/>
-</a>
-🚀 About Me
+<div align="center">
+  <a href="https://www.linkedin.com/in/yabets-abebe-53866136a" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://t.me/ethiominore" target="_blank">
+    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
+  </a>
+  <a href="mailto:yabetsabebe544@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+</div>
 
-I'm a developer based in Ethiopia.
+---
 
-    🔭 I’m currently working on ... Ai app development!)
+### <p align="center">🚀 My Journey & Focus</p>
 
-    🌱 I’m currently learning AI App Development or Vibe Coding, and Crypto Trading.
-
-    👯 I’m looking to collaborate on ETN ecosystem Type of Projects
-
-    📫 How to reach me: yabetsabebe544@gmail.com
-
-    😄 Pronouns: He/Him or She/Her
-
-🛠️ My Tech Stack
-
-Here are a few technologies I've been working with recently:
-
+<!-- Using a table for a two-column layout -->
 <table>
-<tr>
-<td align="center" width="96">
-<a href="#macropower-tech">
-<img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" />
-</a>
-<br>Python
-</td>
-<td align="center" width="96">
-<a href="#macropower-tech">
-<img src="https://skillicons.dev/icons?i=django" width="48" height="48" alt="Django" />
-</a>
-<br>Django
-</td>
-<td align="center" width="96">
-<a href="#macropower-tech">
-<img src="https://skillicons.dev/icons?i=javascript" width="48" height="48" alt="JavaScript" />
-</a>
-<br>JavaScript
-</td>
-<td align="center" width="96">
-<a href="#macropower-tech">
-<img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" />
-</a>
-<br>React
-</td>
-<td align="center" width="96">
-<a href="#macropower-tech">
-<img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" />
-</a>
-<br>Node.js
-</td>
-<td align="center" width="96">
-<a href="#macropower-tech">
-<img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" />
-</a>
-<br>PostgreSQL
-</td>
-<td align="center" width="96">
-<a href="#macropower-tech">
-<img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" />
-</a>
-<br>Docker
-</td>
-</tr>
+  <tr>
+    <td valign="top">
+      I'm vibe coder on a mission to build innovative solutions that solve real-world problems. My current focus is at the exciting intersection of Artificial Intelligence, blockchain technology, and creating intuitive user experiences, all fueled by the spirit of my Ethiopian heritage.
+      <br/><br/>
+      - 🔭 <b>I’m currently building:</b> An AI-powered application designed to streamline daily tasks.
+      <br/>
+      - 🌱 <b>I’m currently learning:</b> The depths of AI App Development, the art of "Vibe Coding", and navigating Crypto Trading.
+      <br/>
+      - 👯 <b>I’m looking to collaborate on:</b> Open-source projects within the <b>ETN ecosystem</b> <a href="https://github.com/Jabez-ETN"><img src="https://raw.githubusercontent.com/Jabez-ETN/Jabez-ETN/main/assets/etn_coin.jpg" width="25" alt="ETN Coin"/></a>.
+      <br/>
+      - 😄 <b>Pronouns:</b> He/Him
+    </td>
+    <td width="35%" align="center">
+      <!-- This image represents my Ethiopian roots and the creative process -->
+      <img src="https://raw.githubusercontent.com/Jabez-ETN/Jabez-ETN/main/assets/jebena.jpg" alt="Ethiopian Jebena" width="200"/>
+    </td>
+  </tr>
 </table>
 
-(You can find more icons at skillicons.dev).
-📊 My GitHub Stats
+---
+
+### <p align="center">🛠️ My Tech Arsenal</p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=[Jabez-ETN]&show_icons=true&theme=radical" alt="Your GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=[Jabez-ETN]&layout=compact&theme=radical" alt="Top Languages" />
+  <em>Here are the tools and technologies I use to bring ideas to life.</em>
+  <br/><br/>
+  
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,django,fastapi&perline=3" alt="Backend Skills"/>
+    <img src="https://skillicons.dev/icons?i=javascript,react,nodejs&perline=3" alt="Frontend Skills"/>
+    <img src="https://skillicons.dev/icons?i=postgres,mysql,redis&perline=3" alt="Database Skills"/>
+    <img src="https://skillicons.dev/icons?i=docker,git,nginx&perline=3" alt="DevOps & Tools"/>
+  </a>
 </p>
+
+---
+
+### <p align="center">📊 My GitHub Activity</p>
+
+<p align="center">
+  <!-- The username 'Jabez-ETN' is correctly used -->
+  <img src="https://github-readme-stats.vercel.app/api?username=Jabez-ETN&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Yabets's GitHub Stats" />
+  <br/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Jabez-ETN&theme=tokyonight&hide_border=true" alt="Yabets's GitHub Streak" />
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jabez-ETN&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <!-- This snake animation is generated by the GitHub Action below -->
+  <img src="https://raw.githubusercontent.com/Jabez-ETN/Jabez-ETN/main/dist/github-contribution-grid-snake.svg" alt="snake"></p>
+</p>
+
+<!-- FOOTER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=078930&height=150&section=footer" alt="Footer Banner"/>
+</p>
+
+---
+<!-- 
+======================================================================
+=        CREATE A FILE AT .github/workflows/main.yml AND PASTE THIS:   =
+======================================================================
+-->
+```yml
+# .github/workflows/main.yml
+name: Generate Snake Animation
+
+on:
+  schedule:
+    # Runs every 6 hours
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v2
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: crazy-max/ghaction-github-pages@v3
+        with:
+          target_branch: main
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+
