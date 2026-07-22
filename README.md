@@ -1,17 +1,6 @@
-<!-- 
-======================================================================
-=                     PASTE THIS INTO YOUR README.md                   =
-======================================================================
--->
-<!-- 
-INSTRUCTIONS: For the images to work, you must first create an 'assets' 
-folder in this repository and upload your images there as 'jebena.jpg' 
-and 'etn_coin.jpg'.
--->
-
-<!-- DYNAMIC HEADER - Updated with Ethiopian Green -->
+<!-- DYNAMIC HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wave&color=078930&height=300&section=header&text=Hi,%20I'm%20Yabets!%20👋&fontSize=70&animation=fadeIn&fontAlignY=38&desc=A%20Developer%20from%20Addis%20Ababa,%20Ethiopia%20🇪🇹&descAlignY=51&descAlign=62" alt="Header Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=wave&color=078930&height=300&section=header&text=Jabez%20Tech%20👋&fontSize=65&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%26%20Technology%20Services%20%7C%20Addis%20Ababa,%20Ethiopia%20🇪🇹&descAlignY=51&descAlign=62" alt="Header Banner"/>
 </p>
 
 <div align="center">
@@ -28,61 +17,60 @@ and 'etn_coin.jpg'.
 
 ---
 
-### <p align="center">🚀 My Journey & Focus</p>
+### <p align="center">🚀 About Jabez Tech</p>
 
-<!-- Using a table for a two-column layout -->
 <table>
   <tr>
     <td valign="top">
-      I'm vibe coder on a mission to build innovative solutions that solve real-world problems. My current focus is at the exciting intersection of Artificial Intelligence, blockchain technology, and creating intuitive user experiences, all fueled by the spirit of my Ethiopian heritage.
+      <b>Jabez Tech</b> is a solo-founded technology services studio delivering end-to-end software development and engineering solutions for client projects. Built on clean architecture, strong security practices, and reliable delivery, we transform complex business problems into scalable digital products.
       <br/><br/>
-      - 🔭 <b>I’m currently building:</b> An AI-powered application designed to streamline daily tasks.
+      - 💻 <b>Web Applications:</b> Modern, responsive client web interfaces engineered with TypeScript.
       <br/>
-      - 🌱 <b>I’m currently learning:</b> The depths of AI App Development, the art of "Vibe Coding", and navigating Crypto Trading.
+      - ⚙️ <b>Backend & APIs:</b> High-performance REST/GraphQL backend systems built with Python & TypeScript.
       <br/>
-      - 👯 <b>I’m looking to collaborate on:</b> Open-source projects within the <b>ETN ecosystem</b> <a href="https://github.com/Jabez-ETN"><img src="https://raw.githubusercontent.com/Jabez-ETN/Jabez-ETN/main/assets/etn_coin.jpg" width="25" alt="ETN Coin"/></a>.
+      - 📱 <b>Mobile Apps:</b> Native iOS mobile applications crafted in Swift.
       <br/>
-      - 😄 <b>Pronouns:</b> He/Him
+      - 🤖 <b>Machine Learning:</b> Applied ML models, intelligence pipelines, and data integration solutions.
+      <br/>
+      - 👯 <b>Open Source & Community:</b> Active contributor to the <b>ETN ecosystem</b> <a href="https://github.com/Jabez-ETN"><img src="https://raw.githubusercontent.com/Jabez-ETN/Jabez-ETN/main/assets/etn_coin.jpg" width="22" alt="ETN Coin"/></a>.
     </td>
-    <td width="35%" align="center">
-      <!-- This image represents my Ethiopian roots and the creative process -->
-      <img src="https://raw.githubusercontent.com/Jabez-ETN/Jabez-ETN/main/assets/jebena.jpg" alt="Ethiopian Jebena" width="200"/>
+    <td width="30%" align="center">
+      <img src="https://raw.githubusercontent.com/Jabez-ETN/Jabez-ETN/main/assets/jebena.jpg" alt="Ethiopian Jebena" width="180"/>
     </td>
   </tr>
 </table>
 
 ---
 
-### <p align="center">🛠️ My Tech Arsenal</p>
+### <p align="center">🛠️ Core Tech Arsenal</p>
 
 <p align="center">
-  <em>Here are the tools and technologies I use to bring ideas to life.</em>
+  <em>The core technologies powering Jabez Tech's client delivery across web, backend, mobile, and ML:</em>
   <br/><br/>
   
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,django,fastapi&perline=3" alt="Backend Skills"/>
-    <img src="https://skillicons.dev/icons?i=javascript,react,nodejs&perline=3" alt="Frontend Skills"/>
-    <img src="https://skillicons.dev/icons?i=postgres,mysql,redis&perline=3" alt="Database Skills"/>
-    <img src="https://skillicons.dev/icons?i=docker,git,nginx&perline=3" alt="DevOps & Tools"/>
+    <!-- Updated skill icons to explicitly feature TypeScript, Python, Swift, React, Node, FastAPI, Postgres, Docker, etc. -->
+    <img src="https://skillicons.dev/icons?i=ts,python,swift&perline=3" alt="Core Languages"/>
+    <img src="https://skillicons.dev/icons?i=react,nodejs,fastapi&perline=3" alt="Web & Backend Frameworks"/>
+    <img src="https://skillicons.dev/icons?i=postgres,redis,docker&perline=3" alt="Database & Infrastructure"/>
+    <img src="https://skillicons.dev/icons?i=git,github,nginx&perline=3" alt="DevOps & Tools"/>
   </a>
 </p>
 
 ---
 
-### <p align="center">📊 My GitHub Activity</p>
+### <p align="center">📊 GitHub Activity & Metrics</p>
 
 <p align="center">
-  <!-- The username 'Jabez-ETN' is correctly used -->
-  <img src="https://github-readme-stats.vercel.app/api?username=Jabez-ETN&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Yabets's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Jabez-ETN&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Jabez Tech GitHub Stats" />
   <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Jabez-ETN&theme=tokyonight&hide_border=true" alt="Yabets's GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Jabez-ETN&theme=tokyonight&hide_border=true" alt="Jabez Tech Streak" />
   <br/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jabez-ETN&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <!-- This snake animation is generated by the GitHub Action below -->
-  <img src="https://raw.githubusercontent.com/Jabez-ETN/Jabez-ETN/main/dist/github-contribution-grid-snake.svg" alt="snake"></p>
+  <img src="https://raw.githubusercontent.com/Jabez-ETN/Jabez-ETN/main/dist/github-contribution-grid-snake.svg" alt="snake">
 </p>
 
 <!-- FOOTER -->
@@ -93,7 +81,7 @@ and 'etn_coin.jpg'.
 ---
 <!-- 
 ======================================================================
-=        CREATE A FILE AT .github/workflows/main.yml AND PASTE THIS:   =
+=       CREATE A FILE AT .github/workflows/main.yml AND PASTE THIS:   =
 ======================================================================
 -->
 ```yml
@@ -125,5 +113,3 @@ jobs:
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-
